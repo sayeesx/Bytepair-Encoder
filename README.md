@@ -1,5 +1,7 @@
-BytePairEncoder Text Tokenization and Encoding Toolkit
+# Chapter 2: Working with Text Data
 
-BytePairEncoder is a simple and efficient text tokenization and byte pair encoding (BPE) toolkit. It converts text into tokens and supports encoding and decoding, making it useful for natural language processing experiments, text analysis, or learning how tokenization works.
 
-pip install -r requirements.tx
+
+- [compare-bpe-tiktoken.ipynb](compare-bpe-tiktoken.ipynb) benchmarks various byte pair encoding implementations
+- [bpe_openai_gpt2.py](bpe_openai_gpt2.py) is the original bytepair encoder code used by OpenAI
+
